@@ -1,0 +1,335 @@
+body {
+    margin: 0;
+    font-family: "Raleway", sans-serif;
+    padding: 0 0 60px 0;
+    color: white;
+}
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url(wedding_couple2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.message {
+    font-family: ;
+    padding: 20px;
+}
+.names {
+    font-size: 3em;
+    font-weight: 300;
+    margin: 0;
+}
+.announcement {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+.date {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.navigation {
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    background-color: white;
+    border-top: 1px solid #ccc;
+}
+.menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-around;
+}
+.item {
+    padding: 0 15px;
+}
+.link {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+.section-couple {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+    background: rgb(245, 229, 231);
+}
+.section-title {
+    font-size: 2.5em;
+    font-weight: 300;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #8d8a8a;
+}
+.image-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.couple-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+.text-block {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+.couple-story {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #555;
+    font-style: italic;
+    text-align: justify;
+    margin-bottom: 40px;
+}
+.button-main {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: rgb(0, 0, 0);
+     color: white;
+     text-decoration: none;
+     font-size: 1.1em;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+     letter-spacing: 1px;
+     transition: background-color 0.1s ease;
+}
+.button-main:hover {
+    background-color: #c9d1da;
+}
+.section-divider {
+    height: 100vh;
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(flowers.jpg);
+    color: rgb(245, 229, 231);
+    background-size: cover;
+    box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.25);
+}
+.divider-content {
+    text-align: center;
+    color: white;
+}
+.divider-title {
+    font-size: 3.5em;
+    margin: 0;
+    font-weight: 400;
+}
+.divider-text {
+    font-size: 1.5em;
+    margin-top: 5px;
+}
+.section-wedding {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+    background-color: rgb(245, 229, 231);
+}
+.section-title-alt {
+    font-size: 2.5em;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #333;
+    letter-spacing: 5px;
+}
+.image-container-alt {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.wedding-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+.details-container {
+    max-width: 800px;
+    margin: 60px auto 40px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.detail-column {
+    width: 45%;
+    min-width: 250px;
+    margin-bottom: 30px;
+}
+.detail-heading {
+    font-size: 2em;
+    font-weight: 300;
+    margin-bottom: 20px;
+    color: #444;
+}
+.detail-text {
+    font-size: 1.1em;
+    line-height: 1.5;
+    color: #555;
+    margin: 5px 0;
+}
+@media (max-width: 550px) {
+    .details-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .detail-column {
+        width: 100%;
+    }
+}
+.section-rsvp-prompt {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #f5d7d7;
+}
+.rsvp-title {
+    font-size: 2.8em;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+}
+.rsvp-date {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+}
+.button-rsvp {
+    display: inline-block;
+    padding: 18px 40px;
+    background-color: #f17d75;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.button-rsvp:hover {
+    background-color: #aaa2a2;
+}
+.site-footer {
+    background-color: #333d47;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+}
+.rsvp-modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+.rsvp-modal:target {
+    display: flex;
+}
+.modal-content {
+    background-color: #fefefe;
+    padding: 30px;
+    max-width: 90%;
+    width: 500px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    position: relative;
+    text-align: center;
+}
+.close-modal-link {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.close-modal-link:hover {
+    color: #333;
+    cursor: pointer;
+}
+.form-title {
+    font-size: 2.2em;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #333;
+}
+.form-subtitle {
+    font-size: 1em;
+    color: #666;
+    margin-bottom: 25px;
+}
+.form-input {
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    text-align: center;
+}
+.form-signoff {
+    font-size: 0.9em;
+    color: #888;
+    font-style: italic;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+.form-actions {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.action-button {
+    flex-grow: 1;
+    padding: 15px 0;
+    border: none;
+    color: white;
+    font-size: 1.1em;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: background-color 0.1s ease;
+}
+.button-going {
+    background-color: #4cae4c;
+    border-radius: 0 4px 4px 0;
+}
+.button-going:hover {
+    background-color: #4cae4c;
+}
+.button-cant-come {
+    background-color: red;
+    border-radius: 0 4px 4px 0;
+}
+.button-cant-come:hover {
+    background-color: #e53935;
+}
